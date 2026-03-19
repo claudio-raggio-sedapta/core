@@ -12,7 +12,7 @@
   "plugins": [
     {
       "name": "sedapta-plugin",
-      "source": "./plugins/sedapta-plugin",
+      "source": "plugins/sedapta-plugin",
       "description": "Full-featured Sedapta plugin with rules, skills, agents, commands, hooks, and MCP"
     }
   ]
