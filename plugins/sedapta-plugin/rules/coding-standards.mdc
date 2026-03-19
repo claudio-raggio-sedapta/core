@@ -7,5 +7,6 @@ coding-standards:
 
 - Prefer small, focused changes with a clear purpose.
 - Use descriptive names for functions, variables, and files.
-- Add concise comments only when non-obvious logic needs context.
+- Always add comments in generated code; write them in English only.
+- Add concise comments for non-obvious logic to provide context.
 - Keep user-facing documentation updated when behavior changes.
