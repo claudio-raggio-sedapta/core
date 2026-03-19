@@ -1,11 +1,11 @@
 {
-  "name": "cursor-plugin-starters",
+  "name": "Sedapta Plugins",
   "owner": {
-    "name": "Your Org",
-    "email": "plugins@example.com"
+    "name": "Sedapta",
+    "email": "claudio.raggio@sedapta.com"
   },
   "metadata": {
-    "description": "Starter marketplace template for Cursor plugins",
+    "description": "Sedapta Plugins for Cursor",
     "version": "0.1.0",
     "pluginRoot": "plugins"
   },

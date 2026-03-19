@@ -1,13 +1,13 @@
 {
-  "name": "starter-simple",
-  "displayName": "Simple Starter",
+  "name": "sedapta-simple",
+  "displayName": "Sedapta Simple",
   "version": "0.1.0",
-  "description": "Minimal Cursor plugin starter with rules and skills.",
+  "description": "Minimal Sedapta plugin with rules and skills.",
   "author": {
-    "name": "Your Org",
-    "email": "plugins@example.com"
+    "name": "Sedapta",
+    "email": "claudio.raggio@sedapta.com"
   },
   "license": "MIT",
-  "keywords": ["cursor", "plugin", "rules", "skills"],
+  "keywords": ["sedapta", "plugin", "rules", "skills"],
   "logo": "assets/logo.svg"
 }
